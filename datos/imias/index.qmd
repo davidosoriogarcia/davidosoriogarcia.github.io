@@ -1,0 +1,35 @@
+---
+title: "IMIAS Manizales"
+---
+
+Base de datos de las personas mayores de Manizales que participan en el International Mobility in Aging Study (IMIAS), con mediciones de 2012, 2014, 2016 y 2022.
+
+| | |
+|---|---|
+| Proyecto | International Mobility in Aging Study (IMIAS) |
+| Población | Personas mayores de Manizales que tenían de 65 a 74 años en 2012. |
+| Financiación | Canadian Institutes of Health Research, Mobility in Aging Initiative (2012, 2014 y 2016), y proyecto Trayectorias de movilidad en ancianos frágiles de Manizales, de la Universidad de Caldas (2022). |
+
+## Personas por año
+
+| 2012 | 2014 | 2016 | 2022 |
+|---|---|---|---|
+| 407 | 372 | 339 | 165 |
+
+## Catálogo de variables
+
+El catálogo lista las preguntas y las mediciones de los cuatro años.
+
+::: {.datos-curso}
+**Acceso con clave**
+
+[Abrir el catálogo](catalogo.html){.boton-grupo}
+:::
+
+## Solicitud de la base
+
+Las personas interesadas en analizar estos datos en su tesis o en un proyecto de investigación pueden solicitar el acceso en el correo david.osorio@ucaldas.edu.co.
+
+## Equipo
+
+Carmen Lucía Curcio Borrero, José Fernando Gómez Montes y David Osorio-García.

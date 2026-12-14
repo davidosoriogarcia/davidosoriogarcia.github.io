@@ -28,6 +28,41 @@
     "text": "Cursos\n\nTaller de ATLAS.ti"
   },
   {
+    "objectID": "datos/imias/index.html",
+    "href": "datos/imias/index.html",
+    "title": "IMIAS Manizales",
+    "section": "",
+    "text": "Base de datos de las personas mayores de Manizales que participan en el International Mobility in Aging Study (IMIAS), con mediciones de 2012, 2014, 2016 y 2022."
+  },
+  {
+    "objectID": "datos/imias/index.html#personas-por-año",
+    "href": "datos/imias/index.html#personas-por-año",
+    "title": "IMIAS Manizales",
+    "section": "Personas por año",
+    "text": "Personas por año\n\n\n\n2012\n2014\n2016\n2022\n\n\n\n\n407\n372\n339\n165"
+  },
+  {
+    "objectID": "datos/imias/index.html#catálogo-de-variables",
+    "href": "datos/imias/index.html#catálogo-de-variables",
+    "title": "IMIAS Manizales",
+    "section": "Catálogo de variables",
+    "text": "Catálogo de variables\nEl catálogo lista las preguntas y las mediciones de los cuatro años.\n\nAcceso con clave\nAbrir el catálogo"
+  },
+  {
+    "objectID": "datos/imias/index.html#solicitud-de-la-base",
+    "href": "datos/imias/index.html#solicitud-de-la-base",
+    "title": "IMIAS Manizales",
+    "section": "Solicitud de la base",
+    "text": "Solicitud de la base\nLas personas interesadas en analizar estos datos en su tesis o en un proyecto de investigación pueden solicitar el acceso en el correo david.osorio@ucaldas.edu.co."
+  },
+  {
+    "objectID": "datos/imias/index.html#equipo",
+    "href": "datos/imias/index.html#equipo",
+    "title": "IMIAS Manizales",
+    "section": "Equipo",
+    "text": "Equipo\nCarmen Lucía Curcio Borrero, José Fernando Gómez Montes y David Osorio-García."
+  },
+  {
     "objectID": "atlasti/utp-2026/index.html",
     "href": "atlasti/utp-2026/index.html",
     "title": "Análisis de datos cualitativos con ATLAS.ti e integración de IA",
