@@ -15,7 +15,7 @@ body-classes: "tipo-edicion plan-curso"
 ------------------------------------------------------------------------
 
 ::: {.firma}
-[David Osorio García]{.nombre}
+[David Osorio-García]{.nombre}
 
 david.osorio\@ucaldas.edu.co
 
