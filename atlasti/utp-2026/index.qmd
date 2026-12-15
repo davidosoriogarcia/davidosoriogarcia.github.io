@@ -1,7 +1,14 @@
 ---
-title: "Análisis de datos cualitativos con ATLAS.ti e integración de IA"
-body-classes: plan-curso
+pagetitle: "Análisis de datos cualitativos con ATLAS.ti e integración de IA"
+body-classes: "tipo-edicion plan-curso"
 ---
+
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<p class="miga"><a href="/cursos/">Cursos y talleres</a> › <a href="/atlasti/">Taller de ATLAS.ti e IA</a></p>
+<h1 class="title">Análisis de datos cualitativos con ATLAS.ti e integración de IA</h1>
+</header>
+```
 
 [Material del grupo](grupo/){.boton-grupo}
 

@@ -1,11 +1,33 @@
 ---
-title: "David Osorio-García"
+# Lo escribe herramientas/pasar_paginas.py desde 00_Docencia/04_Pagina/. No se edita a mano.
+pagetitle: "David Osorio-García"
+body-classes: tipo-portada
 ---
 
-Profesor del Departamento de Antropología y Sociología de la Universidad de Caldas.
+```{=html}
+<h1 class="title con-red"><img class="principal" src="/marca/Logotipo_principal.svg" alt="" width="340" height="100"><img class="red" src="/marca/Red_corta_blanco.svg" alt="" width="130" height="101"><span class="visually-hidden">David Osorio-García</span></h1>
+<p class="cargo">Profesor asociado · Universidad de Caldas<br>
+Doctorando · Pontificia Universidad Javeriana</p>
+<div class="arena">
+<p><strong>Estudio las redes de soporte social y el bienestar de las personas mayores. También investigo la deserción y el rendimiento académico de los estudiantes universitarios.</strong></p>
+</div>
+<div class="puertas">
+<div class="puerta">
+<h2>Investigación</h2>
+<ul>
+<li><a href="/publicaciones/">Publicaciones y ponencias</a></li>
+<li><a href="/proyectos/">Áreas y proyectos</a></li>
+<li><a href="/datos/">Datos y encuestas</a></li>
+</ul>
+</div>
+<div class="puerta">
+<h2>Docencia</h2>
+<ul>
+<li><a href="/cursos/">Cursos y talleres</a></li>
+<li><a href="/tesis/">Dirección de tesis</a></li>
+<li><a href="/software/">Software</a></li>
+</ul>
+</div>
+</div>
 
-[CvLAC](https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001462663) · [ORCID](https://orcid.org/0000-0002-9944-364X)
-
-## Cursos
-
-- [Taller de ATLAS.ti](atlasti/index.qmd)
+```

@@ -1,0 +1,19 @@
+---
+# Lo escribe herramientas/pasar_paginas.py desde 00_Docencia/04_Pagina/. No se edita a mano.
+pagetitle: "Cursos y talleres"
+body-classes: tipo-lista
+---
+
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<h1 class="title">Cursos y talleres</h1>
+</header>
+<ul class="elementos">
+<li>
+<h2><a href="/atlasti/">Taller de ATLAS.ti e IA</a></h2>
+<p>Análisis de datos cualitativos.</p>
+<p class="sec">Edición más reciente: 2026-2, Universidad Tecnológica de Pereira</p>
+</li>
+</ul>
+
+```

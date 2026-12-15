@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: docs
+  # herramientas/ guarda los scripts del sitio y no se publica.
+  render:
+    - "*.qmd"
+    - "!herramientas/"
   resources:
     - "atlasti/utp-2026/grupo/index.html"
     - "atlasti/utp-2026/grupo/ejercicio/index.html"
@@ -8,32 +12,81 @@ project:
     - "atlasti/utp-2026/grupo/grabaciones/index.html"
     - "datos/imias/catalogo.html"
     - "fuentes/*"
+    - "marca/*"
+    - "documentos/*"
     - ".nojekyll"
     - "CNAME"
 
 lang: es
+# Nombre accesible del botón “Menú”; el de Quarto en español es “Navegación de palanca”.
+language:
+  toggle-navigation: "Menú"
 
 website:
   title: "David Osorio-García"
   site-url: "https://davidosoriogarcia.com"
+  favicon: marca/Icono_32.png
+  # Buscador de Quarto, de índice local. Las páginas cifradas entran como recursos y Quarto no las indexa.
+  search:
+    location: navbar
+    type: overlay
+  # Marco común (D-docencia-120 y D-docencia-122). El mismo menú y el mismo pie van en el _quarto.yml de
+  # Pagina_del_grupo/ de cada edición, con direcciones completas: un cambio aquí se repite allá.
   navbar:
-    background: "#ffffff"
-    foreground: "#1a1a1a"
-    left:
-      - href: index.qmd
-        text: Inicio
-      - href: atlasti/index.qmd
-        text: Taller de ATLAS.ti
+    logo: marca/Logotipo_horizontal.svg
+    logo-alt: "David Osorio‑García"
+    title: false
+    collapse-below: lg
+    right:
+      - text: "Investigación"
+        menu:
+          - text: "Áreas y proyectos"
+            href: proyectos/index.qmd
+          - text: "Publicaciones y ponencias"
+            href: publicaciones/index.qmd
+      - text: "Docencia"
+        menu:
+          - text: "Cursos y talleres"
+            href: cursos/index.qmd
+          - text: "Dirección de tesis"
+            href: tesis/index.qmd
+      - text: "Recursos"
+        menu:
+          - text: "Software"
+            href: software/index.qmd
+          - text: "Datos y encuestas"
+            href: datos/index.qmd
+      - text: "Perfil y contacto"
+        href: perfil/index.qmd
+  page-footer:
+    border: false
+    center: |
+      [ORCID](https://orcid.org/0000-0002-9944-364X)
+      [CvLAC](https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001462663)
+      [Google Scholar](https://scholar.google.com/citations?user=6zzaP0oAAAAJ)
+      [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57191837335)
+      [Canal de YouTube](https://youtube.com/Davidosoriogarcia)
+
+      [David Osorio-García]{.sin-corte}, 2026. El contenido tiene licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), salvo indicación contraria.
 
 format:
   html:
     theme: [cosmo, estilos.scss]
     toc: false
+    anchor-sections: false
+    # El sitio no lleva código: sin los colores de código de Quarto.
+    highlight-style: none
     # Regla del sitio: todo enlace que sale del sitio abre en pestaña nueva y los internos en la misma.
     # Quarto la aplica a cualquier enlace nuevo. Las páginas cifradas se arman con su propio _quarto.yml
     # (Pagina_del_grupo/ de cada edición, fuera de este repositorio), que lleva la misma línea.
     link-external-newwindow: true
-    # Medición de visitas (Cloudflare Web Analytics). El código no es secreto: queda a la vista en cada página.
-    include-after-body:
+    include-in-header:
       text: |
-        <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "130b526755304fdc8af98c499dd98f49"}'></script><!-- End Cloudflare Web Analytics -->
+        <link rel="icon" href="/marca/Icono_favicon.ico" sizes="16x16 32x32">
+        <link rel="icon" type="image/png" sizes="16x16" href="/marca/Icono_16.png">
+        <link rel="apple-touch-icon" sizes="180x180" href="/marca/Icono_180.png">
+    include-after-body:
+      - marco_despues.html
+      # Medición de visitas (Cloudflare Web Analytics). El código no es secreto: queda a la vista en cada página.
+      - text: |
+          <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "130b526755304fdc8af98c499dd98f49"}'></script><!-- End Cloudflare Web Analytics -->

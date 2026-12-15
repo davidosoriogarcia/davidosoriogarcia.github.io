@@ -1,0 +1,303 @@
+---
+# Lo escribe herramientas/pasar_paginas.py desde 00_Docencia/04_Pagina/. No se edita a mano.
+pagetitle: "Publicaciones y ponencias"
+body-classes: tipo-referencias
+---
+
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<h1 class="title">Publicaciones y ponencias</h1>
+</header>
+<div class="filtrar" data-tipos="Todas|Artículos|Libros y capítulos|Ponencias" data-areas="Todas|Envejecimiento y vejez|Educación superior|Enseñanza y métodos de investigación|Conflicto, paz y acción política (área no activa)|Otros trabajos" hidden></div>
+<div class="anio">
+<h2>2026</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Artículo · Conflicto, paz y acción política (área no activa)</span>
+Osorio-García, D., &amp; López Becerra, M. H. (2026). <a href="https://doi.org/10.25965/confdhmp.866">Territoires de confrontation armée en Colombie : diversité des conflits et des capacités</a>. <em>Conflictualité</em>, (6).
+</li>
+<li data-tipo="Artículos" data-area="Educación superior">
+<span class="tipo">Artículo · Educación superior</span>
+Osorio-García, D., Espinosa-Herrera, G., &amp; Aricapa Alfonso, M. C. (2026). <a href="https://doi.org/10.1080/14659891.2026.2657863">Mapping the use of psychoactive substances in Latin American university students: A scoping review</a>. <em>Journal of Substance Use</em>, 1–9.
+</li>
+<li data-tipo="Artículos" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Artículo · Conflicto, paz y acción política (área no activa)</span>
+Cuesta Borja, R., &amp; Osorio-García, D. (2026). <a href="https://doi.org/10.30854/anf.1271">Desafíos para la consolidación del derecho étnico-territorial de comunidades negras en el Pacífico colombiano</a>. <em>Ánfora</em>, 33(61), 212–238.
+</li>
+<li data-tipo="Artículos" data-area="Envejecimiento y vejez">
+<span class="tipo">Artículo · Envejecimiento y vejez</span>
+Osorio-García, D. (2026). <a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/26581">Sostén relacional: una propuesta comprensiva sobre la dinámica entre redes de soporte social y bienestar en la vejez</a>. <em>Population Ageing in Latin America</em>, (5), 155–166.
+</li>
+<li data-tipo="Artículos" data-area="Enseñanza y métodos de investigación">
+<span class="tipo">Artículo · Enseñanza y métodos de investigación</span>
+Osorio-García, D., Espinosa-Herrera, G., &amp; Marín-Galvis, A. (2026). <a href="https://doi.org/10.21676/16574923.6270">Application of social innovation in the teaching of social sciences: A competency development approach</a>. <em>Jangwa Pana</em>, 25(1), e6270.
+</li>
+<li data-tipo="Libros y capítulos" data-area="Otros trabajos">
+<span class="tipo">Libro · Otros trabajos</span>
+Pava Yépez, L. J., Osorio-García, D., &amp; Yepes López, V. A. (2026). <a href="https://www.jstor.org/stable/jj.48680359">Transformaciones en la dieta y su impacto en la seguridad alimentaria en las comunidades emberá de Pueblo Rico</a>. Sello Editorial Universidad de Caldas.
+</li>
+<li data-tipo="Ponencias" data-area="Envejecimiento y vejez">
+<span class="tipo">Ponencia · Envejecimiento y vejez</span>
+Osorio-García, D. (2026). <a href="https://revistas.javerianacali.edu.co/index.php/salutemscientiaspiritus/article/view/1957">La conexión social en la vejez: de las desigualdades estructurales a la justicia relacional</a>. XX Congreso Nacional e Internacional de Gerontología y Geriatría (ACGG), Barranquilla, Colombia. Publicada en: <em>Salutem Scientia Spiritus</em>, 12(Supl. 3), 17 (2026).
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2025</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Educación superior">
+<span class="tipo">Artículo · Educación superior</span>
+Osorio-García, D., Bonilla Aranzal, J. K., &amp; Espinosa-Herrera, G. (2025). <a href="https://doi.org/10.15446/anpol.v37n109.118426">¿Qué piensan los estudiantes universitarios sobre la regulación del cannabis? Perspectivas desde una universidad colombiana</a>. <em>Análisis Político</em>, 37(109), 155–182.
+</li>
+<li data-tipo="Artículos" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Artículo · Conflicto, paz y acción política (área no activa)</span>
+Urrea Yela, S., &amp; Osorio-García, D. (2025). <a href="https://doi.org/10.1080/23311983.2025.2456334">From collective vulnerability to the emancipatory agency of the self</a>. <em>Cogent Arts &amp; Humanities</em>, 12(1), 2456334.
+</li>
+<li data-tipo="Libros y capítulos" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Libro · Conflicto, paz y acción política (área no activa)</span>
+Naranjo Burbano, J. S., Osorio-García, D., &amp; Valencia, Y. V. (2025). <a href="https://doi.org/10.2307/jj.30979304">Subjetividades y paramilitarismo en Colombia: el caso del Frente Sur Andaquíes del Caquetá</a>. Universidad de Caldas.
+</li>
+<li data-tipo="Ponencias" data-area="Enseñanza y métodos de investigación">
+<span class="tipo">Ponencia · Enseñanza y métodos de investigación</span>
+Espinosa-Herrera, G., Panesso Cardona, L. F., &amp; Osorio-García, D. (2025). El impacto de la investigación en las ciencias humanas y sociales: desafíos y oportunidades en la formación académica. X Taller Internacional “Las disciplinas humanísticas en la educación”, Matanzas, Cuba.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2024</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Envejecimiento y vejez">
+<span class="tipo">Artículo · Envejecimiento y vejez</span>
+Anaya Mejía, A., &amp; Osorio-García, D. (2024). <a href="https://doi.org/10.15648/Collectivus.vol11num2.2024.4237">Desigualdad social y violencias entre las personas mayores del corregimiento de Barcelona, Quindío</a>. <em>Collectivus, Revista de Ciencias Sociales</em>, 11(2).
+</li>
+<li data-tipo="Artículos" data-area="Envejecimiento y vejez">
+<span class="tipo">Artículo · Envejecimiento y vejez</span>
+Gómez, F., Curcio, C. L., Muñoz, S. L., Arroyave, M. C., Chica, L. V., &amp; Osorio, D. (2024). <a href="https://doi.org/10.56050/01205498.2334">Centenarios y casi-centenarios (95-99): Estudio SABE Colombia</a>. <em>Medicina</em>, 46(1), 116–125.
+</li>
+<li data-tipo="Ponencias" data-area="Educación superior">
+<span class="tipo">Ponencia · Educación superior</span>
+Medina Marín, A., &amp; Osorio-García, D. (2024). <a href="https://portalrevistas.ucb.br/index.php/clabes/article/view/16189">Deserción universitaria asociada a la gestión de emociones y las características socioeducativas de los estudiantes de Trabajo Social</a>. XIII Congreso Latinoamericano sobre Abandono en Educación Superior (CLABES), Heredia, Costa Rica. Publicada en: <em>Memoria del XIII CLABES</em>, p. 110. Universidad Nacional, Heredia (2025).
+</li>
+<li data-tipo="Ponencias" data-area="Otros trabajos">
+<span class="tipo">Ponencia · Otros trabajos</span>
+Espinosa-Herrera, G., &amp; Osorio-García, D. (2024). Evaluación y fortalecimiento de políticas públicas para jóvenes en el departamento de Caldas, Colombia: integración, participación y diversidad. V Congreso Internacional de Investigadores sobre Juventudes, Matanzas, Cuba.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2023</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Artículo · Conflicto, paz y acción política (área no activa)</span>
+Ceballos-Ruiz, P. A., &amp; Osorio-García, D. (2023). <a href="https://doi.org/10.1080/14680777.2023.2196606">Feminism and Facebook: the possibility of political subjectivation experiences</a>. <em>Feminist Media Studies</em>.
+</li>
+<li data-tipo="Artículos" data-area="Otros trabajos">
+<span class="tipo">Artículo · Otros trabajos</span>
+Osorio-García, D., Hernández-Pulgarín, G., &amp; Escobar, D. A. (2023). <a href="https://doi.org/10.1016/j.ssci.2023.106120">Profiles of pedestrian risk behavior while crossing the street</a>. <em>Safety Science</em>, 163, 106120.
+</li>
+<li data-tipo="Libros y capítulos" data-area="Otros trabajos">
+<span class="tipo">Libro · Otros trabajos</span>
+Hernández-Pulgarín, G., Osorio-García, D., &amp; Escobar, D. A. (2023). <a href="https://doi.org/10.2307/jj.9345403">Seguridad vial en la ciudad de Manizales: estudio transdisciplinar de cruces peatonales</a>. Universidad de Caldas.
+</li>
+<li data-tipo="Libros y capítulos" data-area="Otros trabajos">
+<span class="tipo">Libro · Otros trabajos</span>
+De la Ossa Guerra, J. C., De la Ossa Guerra, L. M., &amp; Osorio-García, D. (2023). <a href="https://editorial.tirant.com/free_ebooks/9786289547597.pdf">Trabajo campesino, prácticas colectivas y acción femenina. Aproximación etnográfica al mundo rural en dos corregimientos de Ovejas, Sucre</a>. Tirant lo Blanch.
+</li>
+<li data-tipo="Libros y capítulos" data-area="Otros trabajos">
+<span class="tipo">Libro · Otros trabajos</span>
+Osorio-García, D., Delgado Enríquez, L., &amp; Quintero Gaviria, J. A. (Eds.). (2023). <a href="https://repository.cinde.org.co/items/68d421b5-11f9-4a06-8902-0bc06208112a">Análisis situacional para la toma de decisiones en seis municipios de Colombia</a>. Fundación CINDE.
+</li>
+<li data-tipo="Libros y capítulos" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Libro · Conflicto, paz y acción política (área no activa)</span>
+Osorio-García, D., &amp; López Becerra, M. H. (Coords.). (2023). <a href="https://editorial.tirant.com/free_ebooks/9786287653146.pdf">Territorios de la confrontación armada en Colombia: diversidad de conflictos y diversidad de capacidades</a>. Tirant lo Blanch; Universidad de Caldas.
+</li>
+<li data-tipo="Ponencias" data-area="Enseñanza y métodos de investigación">
+<span class="tipo">Ponencia · Enseñanza y métodos de investigación</span>
+Espinosa-Herrera, G., &amp; Osorio-García, D. (2023). <a href="https://congresos.fahce.unlp.edu.ar/elmecs/viii-elmecs/actas/ponencia-240618121653742257">Navegando en la complejidad: desafíos para la investigación social desde la interseccionalidad</a>. VIII Encuentro Latinoamericano de Metodología de las Ciencias Sociales (ELMeCS), Salto, Uruguay. Publicada en: <em>Actas del VIII ELMeCS</em>, mesa 6. ISSN 2408-3976.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2022</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Otros trabajos">
+<span class="tipo">Artículo · Otros trabajos</span>
+Osorio-García, D., Escobar, D. A., &amp; Hernández-Pulgarín, G. (2022). <a href="https://doi.org/10.4067/S0718-07642022000500155">Variables de comportamiento peatonal para la priorización de puntos críticos evaluados a partir de auditorías en seguridad vial</a>. <em>Información Tecnológica</em>, 33(5), 155–164.
+</li>
+<li data-tipo="Ponencias" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Ponencia · Conflicto, paz y acción política (área no activa)</span>
+Osorio-García, D. (2022). Territoires de confrontation armée en Colombie : diversité des conflits et des capacités. Les défis du tissu social dans la construction des pactes territoriaux, Université de Strasbourg, Estrasburgo, Francia.
+</li>
+<li data-tipo="Ponencias" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Ponencia · Conflicto, paz y acción política (área no activa)</span>
+Osorio-García, D. (2022). Territorios de la confrontación armada en Colombia: diversidad de conflictos y de capacidades. II Seminario Internacional de Experiencias y Desafíos para la Paz Social y Ambiental en los Territorios, Chocó, Colombia.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2021</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Envejecimiento y vejez">
+<span class="tipo">Artículo · Envejecimiento y vejez</span>
+Gómez, J. F., Osorio-García, D., Panesso, L., &amp; Curcio, C. L. (2021). <a href="https://doi.org/10.26633/RPSP.2021.98">Healthy aging determinants and disability among older adults: SABE Colombia</a>. <em>Pan American Journal of Public Health</em>, 45.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2020</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Educación superior">
+<span class="tipo">Artículo · Educación superior</span>
+Tapasco-Alzate, O. A., Ruiz-Ortega, F. J., Osorio-García, D., &amp; Ramírez-Ramírez, D. (2020). <a href="https://doi.org/10.17227/rce.num81-7530">El historial académico de secundaria como factor predictor del rendimiento universitario. Caso de estudio</a>. <em>Revista Colombiana de Educación</em>, (81), 147–170.
+</li>
+<li data-tipo="Artículos" data-area="Otros trabajos">
+<span class="tipo">Artículo · Otros trabajos</span>
+Tapasco-Alzate, O. A., Giraldo-García, J. A., &amp; Osorio-García, D. (2020). <a href="https://doi.org/10.25100/cdea.v36i66.8465">Work productivity management in knowledge-intensive service companies: considerations and challenges</a>. <em>Cuadernos de Administración</em>, 36(66), 64–77.
+</li>
+<li data-tipo="Libros y capítulos" data-area="Envejecimiento y vejez">
+<span class="tipo">Capítulo · Envejecimiento y vejez</span>
+Panesso, L., Osorio-García, D., &amp; Curcio, C. L. (2020). <a href="https://www.saldarriagaconcha.org/wp-content/uploads/2025/02/LibroMisionCaldasEnvejece_Digital-min.pdf">Aspectos demográficos del envejecimiento en Caldas</a>. En C. L. Curcio Borrero (Ed.), <em>Misión Caldas envejece</em>. Universidad de Caldas.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2019</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Educación superior">
+<span class="tipo">Artículo · Educación superior</span>
+Tapasco-Alzate, O. A., Ruiz-Ortega, F. J., Osorio-García, D., &amp; Ramírez-Ramírez, D. (2019). <a href="https://doi.org/10.5294/edu.2019.22.1.5">Deserción estudiantil: incidencia de factores institucionales relacionados con los procesos de admisión</a>. <em>Educación y Educadores</em>, 22(1), 81–100.
+</li>
+<li data-tipo="Ponencias" data-area="Envejecimiento y vejez">
+<span class="tipo">Ponencia · Envejecimiento y vejez</span>
+Osorio-García, D. (2019). <a href="https://sociologia-alas.org/2021/04/07/gt8-presentacion-de-dossier-desigualdad-pobreza-y-exclusion-social/">Desigualdades sociales en el envejecimiento y la vejez en Colombia</a>. XXXII Congreso de la Asociación Latinoamericana de Sociología (ALAS), Lima, Perú. Publicada en: <em>Dossier Desigualdad, pobreza y exclusión social</em>, grupo de trabajo 8. ALAS, Lima (2021). ISBN 978-612-48166-9-7.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2018</h2>
+<ul class="refs">
+<li data-tipo="Libros y capítulos" data-area="Envejecimiento y vejez">
+<span class="tipo">Libro · Envejecimiento y vejez</span>
+Curcio, C. L., Gómez, J. F., &amp; Osorio-García, D. (2018). <a href="/documentos/2018_Lineamientos_PP_envejecimiento_y_vejez_Caldas_2018_2028.pdf">Lineamientos de la política pública de envejecimiento y vejez. Departamento de Caldas 2018-2028</a> (PDF). Universidad de Caldas.
+</li>
+<li data-tipo="Ponencias" data-area="Enseñanza y métodos de investigación">
+<span class="tipo">Ponencia · Enseñanza y métodos de investigación</span>
+Osorio-García, D., &amp; Espinosa-Herrera, G. (2018). <a href="https://congresos.fahce.unlp.edu.ar/elmecs/vi-elmecs/actas/ponencia-220907183005479871">El desarrollo de competencias de innovación social como apoyo en la enseñanza y el aprendizaje de la investigación social. Un acercamiento a un modelo de enseñanza que articula el aula con las problemáticas sociales</a>. VI Encuentro Latinoamericano de Metodología de las Ciencias Sociales (ELMeCS), Cuenca, Ecuador. Publicada en: <em>Actas del VI ELMeCS</em>, mesa 5. ISSN 2408-3976.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2017</h2>
+<ul class="refs">
+<li data-tipo="Ponencias" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Ponencia · Conflicto, paz y acción política (área no activa)</span>
+Osorio-García, D. (2017). ¿Quiénes vamos ganando? Acercamiento a las prácticas políticas en las elecciones del 2014 en Aguadas, Caldas (Colombia). XXXI Congreso de la Asociación Latinoamericana de Sociología (ALAS), Montevideo, Uruguay.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2016</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Educación superior">
+<span class="tipo">Artículo · Educación superior</span>
+Espinosa-Herrera, G., Castellanos-Obregón, J. M., &amp; Osorio-García, D. (2016). <a href="https://doi.org/10.11600/1692715x.14238060615">Condición juvenil y drogas en universitarios: el caso de una universidad regional</a>. <em>Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud</em>, 14(2), 1451–1468.
+</li>
+<li data-tipo="Artículos" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Artículo · Conflicto, paz y acción política (área no activa)</span>
+Castellanos-Obregón, J. M., Osorio-García, D., &amp; Tapasco-Alzate, O. (2016). <a href="https://doi.org/10.15446/anpol.v29n87.60715">Estrategias de movilización, reclutamiento y composición de listas en elecciones locales</a>. <em>Análisis Político</em>, 29(87).
+</li>
+<li data-tipo="Artículos" data-area="Educación superior">
+<span class="tipo">Artículo · Educación superior</span>
+Tapasco-Alzate, O. A., Ruiz-Ortega, F. J., &amp; Osorio-García, D. (2016). <a href="https://revistasojs.ucaldas.edu.co/index.php/latinoamericana/article/view/4031">Estudio del poder predictivo del puntaje de admisión sobre el desempeño académico universitario</a>. <em>Revista Latinoamericana de Estudios Educativos</em>, 12(2), 148–165.
+</li>
+<li data-tipo="Ponencias" data-area="Enseñanza y métodos de investigación">
+<span class="tipo">Ponencia · Enseñanza y métodos de investigación</span>
+Osorio-García, D. (2016). La investigación social y las herramientas digitales. Ciclo de conferencias Biblioteca Abierta, Universidad de Caldas, Manizales, Colombia.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2015</h2>
+<ul class="refs">
+<li data-tipo="Libros y capítulos" data-area="Otros trabajos">
+<span class="tipo">Libro · Otros trabajos</span>
+Osorio-García, D., &amp; Correa Quintero, D. (2015). <a href="/documentos/2015_Afrodoradenses_haciendo_la_diferencia.pdf">Afrodoradenses haciendo la diferencia. Plan de etnodesarrollo de la población afrocolombiana del municipio de La Dorada, Caldas</a> (PDF). Alcaldía de La Dorada.
+</li>
+<li data-tipo="Ponencias" data-area="Educación superior">
+<span class="tipo">Ponencia · Educación superior</span>
+Tapasco-Alzate, O. A., Osorio-García, D., &amp; Ruiz-Ortega, F. J. (2015). <a href="https://revistas.utp.ac.pa/index.php/clabes/article/view/1107">Tasa de deserción consolidada por cohortes y perfiles de deserción diferenciados por facultades. Estudio de caso: Universidad de Caldas (Colombia)</a>. V Conferencia Latinoamericana sobre el Abandono en la Educación Superior (CLABES), Talca, Chile. Publicada en: <em>Congresos CLABES</em> (2015).
+</li>
+<li data-tipo="Ponencias" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Ponencia · Conflicto, paz y acción política (área no activa)</span>
+Osorio-García, D. (2015). ¿Quiénes vamos ganando? Acercamiento a las prácticas políticas en las elecciones del 2014 en Aguadas, Caldas. XV Congreso de Antropología en Colombia, Santa Marta, Colombia.
+</li>
+<li data-tipo="Ponencias" data-area="Enseñanza y métodos de investigación">
+<span class="tipo">Ponencia · Enseñanza y métodos de investigación</span>
+Osorio-García, D., &amp; Castellanos-Obregón, J. M. (2015). Los compromisos éticos y políticos en los quehaceres antropológicos. Reflexiones sobre la formación en investigación social. XV Congreso de Antropología en Colombia, Santa Marta, Colombia.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2014</h2>
+<ul class="refs">
+<li data-tipo="Ponencias" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Ponencia · Conflicto, paz y acción política (área no activa)</span>
+Osorio-García, D., Castellanos-Obregón, J. M., &amp; Tapasco-Alzate, O. A. (2014). <a href="https://www.aacademica.org/000-081/351">Labrando el camino para la política: trayectorias políticas de los candidatos al Concejo de Manizales (Colombia) del 2011</a>. XI Congreso Argentino de Antropología Social, Rosario, Argentina. Publicada en: <em>Acta Académica</em>.
+</li>
+</ul>
+</div>
+<div class="anio">
+<h2>2013</h2>
+<ul class="refs">
+<li data-tipo="Artículos" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Artículo · Conflicto, paz y acción política (área no activa)</span>
+Castellanos-Obregón, J. M., Tapasco-Alzate, O., Gallego, C. A., Osorio-García, D., Urrea Yela, S., Orozco, L. H., &amp; Espeleta, J. (2013). <a href="https://revistasojs.ucaldas.edu.co/index.php/virajes/article/view/974">El Movimiento Independiente de Renovación Absoluta y la producción de incentivos religiosos para la acción política en Manizales (Colombia)</a>. <em>Revista de Antropología y Sociología: Virajes</em>, 15(1), 175–208.
+</li>
+<li data-tipo="Ponencias" data-area="Conflicto, paz y acción política (área no activa)">
+<span class="tipo">Ponencia · Conflicto, paz y acción política (área no activa)</span>
+Osorio-García, D., &amp; Castellanos-Obregón, J. M. (2013). Políticas del desinterés: el Movimiento Independiente de Renovación Absoluta y la producción de incentivos religiosos para la acción política en Manizales (Colombia). X Reunión de Antropología del Mercosur, Córdoba, Argentina.
+</li>
+</ul>
+</div>
+
+<script>
+// Filtros por tipo de obra y por área. Sin JavaScript no aparecen y la lista muestra todas las obras.
+(function () {
+  var caja = document.querySelector(".filtrar");
+  if (!caja) return;
+  var obras = Array.prototype.slice.call(document.querySelectorAll("ul.refs > li"));
+  var elegido = { tipo: "", area: "" };
+  // Los botones se escriben aquí para que sus rótulos no entren al texto del buscador.
+  [["tipo", "Tipo de obra", caja.dataset.tipos], ["area", "Área", caja.dataset.areas]].forEach(function (g) {
+    var rotulo = document.createElement("p"), grupo = document.createElement("div");
+    rotulo.className = "filtro-rot"; rotulo.id = "f-" + g[0]; rotulo.textContent = g[1];
+    grupo.className = "filtros-obras"; grupo.setAttribute("role", "group"); grupo.setAttribute("aria-labelledby", rotulo.id);
+    g[2].split("|").forEach(function (v) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = v; b.dataset.grupo = g[0]; b.dataset.valor = v === "Todas" ? "" : v;
+      grupo.appendChild(b);
+    });
+    caja.append(rotulo, grupo);
+  });
+  function cabe(o, tipo, area) { return (!tipo || o.dataset.tipo === tipo) && (!area || o.dataset.area === area); }
+  function pintar() {
+    obras.forEach(function (o) { o.hidden = !cabe(o, elegido.tipo, elegido.area); });
+    document.querySelectorAll(".anio").forEach(function (a) { a.hidden = !a.querySelector("li:not([hidden])"); });
+    caja.querySelectorAll("button").forEach(function (b) {
+      var g = b.dataset.grupo, v = b.dataset.valor;
+      b.setAttribute("aria-pressed", String(elegido[g] === v));
+      // Un botón que dejaría la lista vacía con el otro filtro puesto queda desactivado.
+      b.disabled = !obras.some(function (o) { return g === "tipo" ? cabe(o, v, elegido.area) : cabe(o, elegido.tipo, v); });
+    });
+  }
+  caja.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b) return;
+    elegido[b.dataset.grupo] = b.dataset.valor;
+    pintar();
+  });
+  caja.hidden = false;
+  pintar();
+})();
+</script>
+```

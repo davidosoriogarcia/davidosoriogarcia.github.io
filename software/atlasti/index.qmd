@@ -1,0 +1,26 @@
+---
+# Lo escribe herramientas/pasar_paginas.py desde 00_Docencia/04_Pagina/. No se edita a mano.
+pagetitle: "ATLAS.ti"
+body-classes: tipo-ficha
+---
+
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<p class="miga"><a href="/software/">Software</a></p>
+<h1 class="title">ATLAS.ti</h1>
+</header>
+<p>Software para el análisis de datos cualitativos, con herramientas de inteligencia artificial.</p>
+<div class="caja">
+<dl class="datos">
+<dt>Sistemas</dt>
+<dd>Windows y Mac, y una versión web</dd>
+<dt>Licencia</dt>
+<dd>De pago, con una prueba gratuita en <a href="https://my.atlasti.com/get-trial">my.atlasti.com/get-trial</a></dd>
+</dl>
+</div>
+<h2>Cursos</h2>
+<ul class="enlaces">
+<li><a href="/atlasti/">Taller de ATLAS.ti e IA</a></li>
+</ul>
+
+```

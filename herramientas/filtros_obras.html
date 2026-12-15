@@ -1,0 +1,40 @@
+<script>
+// Filtros por tipo de obra y por área. Sin JavaScript no aparecen y la lista muestra todas las obras.
+(function () {
+  var caja = document.querySelector(".filtrar");
+  if (!caja) return;
+  var obras = Array.prototype.slice.call(document.querySelectorAll("ul.refs > li"));
+  var elegido = { tipo: "", area: "" };
+  // Los botones se escriben aquí para que sus rótulos no entren al texto del buscador.
+  [["tipo", "Tipo de obra", caja.dataset.tipos], ["area", "Área", caja.dataset.areas]].forEach(function (g) {
+    var rotulo = document.createElement("p"), grupo = document.createElement("div");
+    rotulo.className = "filtro-rot"; rotulo.id = "f-" + g[0]; rotulo.textContent = g[1];
+    grupo.className = "filtros-obras"; grupo.setAttribute("role", "group"); grupo.setAttribute("aria-labelledby", rotulo.id);
+    g[2].split("|").forEach(function (v) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = v; b.dataset.grupo = g[0]; b.dataset.valor = v === "Todas" ? "" : v;
+      grupo.appendChild(b);
+    });
+    caja.append(rotulo, grupo);
+  });
+  function cabe(o, tipo, area) { return (!tipo || o.dataset.tipo === tipo) && (!area || o.dataset.area === area); }
+  function pintar() {
+    obras.forEach(function (o) { o.hidden = !cabe(o, elegido.tipo, elegido.area); });
+    document.querySelectorAll(".anio").forEach(function (a) { a.hidden = !a.querySelector("li:not([hidden])"); });
+    caja.querySelectorAll("button").forEach(function (b) {
+      var g = b.dataset.grupo, v = b.dataset.valor;
+      b.setAttribute("aria-pressed", String(elegido[g] === v));
+      // Un botón que dejaría la lista vacía con el otro filtro puesto queda desactivado.
+      b.disabled = !obras.some(function (o) { return g === "tipo" ? cabe(o, v, elegido.area) : cabe(o, elegido.tipo, v); });
+    });
+  }
+  caja.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b) return;
+    elegido[b.dataset.grupo] = b.dataset.valor;
+    pintar();
+  });
+  caja.hidden = false;
+  pintar();
+})();
+</script>

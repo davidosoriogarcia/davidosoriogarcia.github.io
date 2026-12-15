@@ -1,0 +1,104 @@
+---
+# Lo escribe herramientas/pasar_paginas.py desde 00_Docencia/04_Pagina/. No se edita a mano.
+pagetitle: "Dirección de tesis"
+body-classes: tipo-prosa
+---
+
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<h1 class="title">Dirección de tesis</h1>
+</header>
+<p>Dirijo trabajos de grado y tesis de posgrado. Si busca director para un trabajo sobre envejecimiento y vejez, educación superior u otro tema de mis <a href="/proyectos/">Áreas y proyectos</a>, escríbame a <a href="mailto:david.osorio@ucaldas.edu.co">david.osorio@ucaldas.edu.co</a>.</p>
+<h2>Tesis dirigidas</h2>
+<details class="grupo" open>
+<summary><h3>Posgrado</h3> <span class="n">8 trabajos</span></summary>
+<ul class="proy">
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/19818">Corresponsabilidad social y satisfacción de necesidades en la atención a la población mayor vulnerable: estudio de caso en un centro de protección social de Bogotá, Colombia</a></p>
+<p class="sec">Maestría en Ciencias Sociales · 2024</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/20831">La autogestión comunitaria como mecanismo de resistencia contra la mercantilización del agua en el municipio de Riosucio</a></p>
+<p class="sec">Maestría en Ciencias Sociales · 2024</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/21754">Deserción universitaria asociada a la gestión de emociones y las características socioeducativas en estudiantes de trabajo social de la Universidad del Valle, sede Zarzal (2017-2021)</a></p>
+<p class="sec">Maestría en Ciencias Sociales · 2024</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/20852">Articulación de las demandas de los movimientos sociales: el paro nacional en Colombia, 2021</a></p>
+<p class="sec">Maestría en Justicia Social y Construcción de Paz · 2024</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/19571">Vulnerabilidad y prácticas políticas de líderes comunitarios en Caimalito y las Colonias, Pereira 2020</a></p>
+<p class="sec">Maestría en Justicia Social y Construcción de Paz · 2023</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/19673">Representaciones sociales y políticas públicas de envejecimiento y vejez del departamento de Caldas</a></p>
+<p class="sec">Maestría en Salud Pública · 2023</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/17423">Ajustes de las expectativas de vida en egresados de una institución rural en Manizales</a></p>
+<p class="sec">Maestría en Educación · 2022</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/17236">Una experiencia autobiográfica de subjetivación política feminista narrada desde Facebook</a></p>
+<p class="sec">Maestría en Ciencias Sociales · 2021</p>
+</li>
+</ul>
+</details>
+<details class="grupo">
+<summary><h3>Pregrado</h3> <span class="n">12 trabajos</span></summary>
+<ul class="proy">
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/19799">Pamiva - Hijos de la Anaconda Ancestral: el uso y conocimiento de las plantas como herramienta para comprender las transformaciones sociales en la etnia Cubeo entre 1939 y 2023</a></p>
+<p class="sec">Antropología · 2024</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/20833">Eficacia docente y desempeño académico en establecimientos de educación media en Colombia</a></p>
+<p class="sec">Antropología · 2024</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/21532">Ser viejo y hacerse viejo: trayectorias de vida de personas mayores en condiciones de desigualdades sociales en Bucaramanga, Colombia, 2022-2023</a></p>
+<p class="sec">Antropología · 2024</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/18887">Cuidar para ser cuidado: contextos familiares de cuidado en la ciudad de Manizales, 2022</a></p>
+<p class="sec">Antropología · 2023</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/19501">Subjetividades y paramilitarismo en Colombia: el caso del Frente Sur Andaquíes en el Caquetá</a></p>
+<p class="sec">Antropología · 2023</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/17397">Prácticas institucionales de cuidado de adultos mayores en el contexto de la pandemia del Covid-19 en Manizales - Caldas</a></p>
+<p class="sec">Antropología · 2022</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/17408">Representaciones sociales de la vejez en el corregimiento de San Félix, Caldas</a></p>
+<p class="sec">Antropología · 2022</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/17901">Sortear el campo: un acercamiento a la vida y lucha de las mujeres mayores de la vereda Guayabito en el municipio de Cartago, Valle del Cauca</a></p>
+<p class="sec">Antropología · 2022</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/18030">La vejez en los tiempos del cólera</a></p>
+<p class="sec">Antropología · 2022</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/18079">Autopercepción sobre el proceso de envejecimiento de los adultos mayores que frecuentan el parque principal del municipio de Villamaría (Caldas)</a></p>
+<p class="sec">Antropología · 2022</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/16625">“El morro sancancio - ese muchachito sólo nos da susticos": Vulnerabilidad y desigualdades de envejecer, en contexto de riesgo de desastre en el Barrio Aranjuez, Manizales</a></p>
+<p class="sec">Antropología · 2021</p>
+</li>
+<li>
+<p class="nombre"><a href="https://repositorio.ucaldas.edu.co/handle/ucaldas/16940">¿Asociarnos pa’ qué?: Aproximación etnográfica a la acción colectiva rural de Ovejas, Sucre (Caso de los corregimientos de San Rafael y La Peña)</a></p>
+<p class="sec">Antropología · 2021</p>
+</li>
+</ul>
+</details>
+
+```

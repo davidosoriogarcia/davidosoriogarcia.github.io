@@ -1,0 +1,25 @@
+---
+# Lo escribe herramientas/pasar_paginas.py desde 00_Docencia/04_Pagina/. No se edita a mano.
+pagetitle: "Perfil y contacto"
+body-classes: tipo-prosa
+---
+
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<h1 class="title">Perfil y contacto</h1>
+</header>
+<p>David Osorio-García es profesor asociado del Departamento de Antropología y Sociología de la Universidad de Caldas y doctorando en Ciencias Sociales y Humanas de la Pontificia Universidad Javeriana. Estudia el envejecimiento y la vejez, en particular las redes de soporte social y el bienestar de las personas mayores. Investiga también la deserción y el rendimiento académico de los estudiantes en la educación superior. Trabaja con métodos cualitativos y cuantitativos y es ATLAS.ti Professional Trainer. Es investigador asociado de Minciencias y miembro del grupo de investigación Comunicación, Cultura y Sociedad y de la Latin American Research Network on Ageing (LARNA), del Oxford Institute of Population Ageing.</p>
+<h2>Contacto</h2>
+<p>Correo: <a href="mailto:david.osorio@ucaldas.edu.co">david.osorio@ucaldas.edu.co</a></p>
+<ul class="enlaces">
+<li><a href="https://orcid.org/0000-0002-9944-364X">ORCID</a></li>
+<li><a href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001462663">CvLAC</a></li>
+<li><a href="https://scholar.google.com/citations?user=6zzaP0oAAAAJ">Google Scholar</a></li>
+<li><a href="https://www.scopus.com/authid/detail.uri?authorId=57191837335">Scopus</a></li>
+<li><a href="https://youtube.com/Davidosoriogarcia">Canal de YouTube</a></li>
+</ul>
+<h2>Trayectoria</h2>
+<p>David Osorio-García es antropólogo (2014) y magíster en Ciencias Sociales (2017) de la Universidad de Caldas, en doble titulación con el máster en Ciencias Humanas y Sociales, mención Ciencias de la Educación, de la Université Paris-Est Créteil (2018). Cursa el Doctorado en Ciencias Sociales y Humanas de la Pontificia Universidad Javeriana, con una tesis sobre la contribución de las redes de soporte social al bienestar de las personas mayores de Manizales.</p>
+<p>En la Universidad de Caldas es profesor del Departamento de Antropología y Sociología desde 2015. Allí dirigió el Programa de Antropología (2018-2019), el Departamento (2020-2023) y la Maestría en Ciencias Sociales (2022-2024), y coordinó el Laboratorio de Estudios Sociales Comparados (2021-2023). Enseña diseño de investigación y análisis de datos cualitativos y cuantitativos en posgrados de la Universidad de Caldas, la Universidad Autónoma de Manizales y la Universidad Tecnológica de Pereira. Fue investigador principal en la elaboración de la Política de envejecimiento y vejez en Caldas (2017-2018) y coinvestigador del proyecto Trayectorias de movilidad en ancianos frágiles de Manizales (2020-2023).</p>
+
+```

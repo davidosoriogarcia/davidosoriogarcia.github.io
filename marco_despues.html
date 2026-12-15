@@ -1,0 +1,88 @@
+<script>
+// Marco común del sitio: página activa en el menú y campo "Buscar en el sitio" dentro del menú del teléfono.
+(function () {
+  // Las páginas de un curso se marcan bajo "Cursos y talleres"; las demás, bajo la dirección de su grupo.
+  var ruta = location.pathname.replace(/index\.html$/, "");
+  var grupo = ruta.indexOf("/atlasti/") === 0 ? "/cursos/" : ruta;
+  document.querySelectorAll(".navbar .dropdown-item, .navbar .nav-link").forEach(function (a) {
+    var h = a.getAttribute("href");
+    if (!h || h === "#") return;
+    var destino = new URL(a.href, location.href).pathname.replace(/index\.html$/, "");
+    if (destino === "/" || grupo.indexOf(destino) !== 0) return;
+    a.classList.add("active");
+    a.setAttribute("aria-current", destino === ruta ? "page" : "true");
+    var lista = a.closest(".dropdown");
+    if (lista) lista.querySelector(".dropdown-toggle").classList.add("active");
+  });
+
+  // "Ir al contenido" es lo primero que recibe el foco. Se pone aquí porque escrito en la página entra al buscador.
+  var contenido = document.getElementById("quarto-document-content") || document.getElementById("quarto-content");
+  if (contenido) {
+    contenido.setAttribute("tabindex", "-1");
+    var saltar = document.createElement("a");
+    saltar.className = "saltar";
+    saltar.href = "#" + contenido.id;
+    saltar.textContent = "Ir al contenido";
+    document.body.insertBefore(saltar, document.body.firstChild);
+  }
+
+  var menu = document.getElementById("navbarCollapse");
+  if (!menu) return;
+  var boton = document.querySelector(".navbar-toggler");
+  if (boton) boton.removeAttribute("role");   // Quarto lo anuncia como menú; es un botón.
+
+  // Buscador: después del menú también para el teclado, con su nombre en español y con el foco de vuelta al cerrarlo.
+  var buscador = document.getElementById("quarto-search");
+  if (buscador) {
+    menu.after(buscador);
+    var nombrar = function () {
+      buscador.querySelectorAll('[title="Search"]').forEach(function (e) { e.title = "Buscar"; });
+      buscador.querySelectorAll('[aria-label="Search"]').forEach(function (e) { e.setAttribute("aria-label", "Buscar"); });
+      if (buscador.title) buscador.removeAttribute("title");
+    };
+    new MutationObserver(nombrar).observe(buscador, { childList: true, subtree: true, attributes: true, attributeFilter: ["title", "aria-label"] });
+    nombrar();
+    new MutationObserver(function (cambios) {
+      var cerrado = cambios.some(function (c) {
+        return Array.prototype.some.call(c.removedNodes, function (n) { return n.classList && n.classList.contains("aa-DetachedOverlay"); });
+      });
+      if (!cerrado || document.querySelector(".aa-DetachedOverlay") || document.activeElement !== document.body) return;
+      var origen = [document.querySelector(".aa-DetachedSearchButton"), document.getElementById("busca-menu")].filter(function (e) { return e && e.offsetHeight; })[0];
+      if (origen) origen.focus();
+    }).observe(document.body, { childList: true });
+  }
+
+  // Quien llega desde el buscador ve lo que buscó: se abren los grupos cerrados que lo contienen. kQuery es la búsqueda
+  // que Quarto toma de la dirección al cargar (quarto-search.js).
+  if (typeof kQuery === "string" && kQuery) window.addEventListener("load", function () {
+    setTimeout(function () {
+      var marcas = document.querySelectorAll("main mark");
+      marcas.forEach(function (m) { var g = m.closest("details"); if (g) g.open = true; });
+      if (marcas.length) marcas[0].scrollIntoView({ block: "center" });
+    }, 200);
+  });
+
+  var f = document.createElement("form");
+  f.className = "busca";
+  f.setAttribute("role", "search");
+  f.innerHTML = '<label for="busca-menu">Buscar en el sitio</label><div><input id="busca-menu" type="text" autocomplete="off"><button type="submit" class="boton">Buscar</button></div>';
+  menu.insertBefore(f, menu.firstChild);
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    abrir(document.getElementById("busca-menu").value);
+  });
+  // Abre el buscador de Quarto y le pasa lo escrito.
+  function abrir(texto) {
+    if (!window.quartoOpenSearch) return;
+    window.quartoOpenSearch();
+    var intentos = 0;
+    (function poner() {
+      var campo = document.querySelector(".aa-DetachedContainer .aa-Input");
+      if (!campo) { if (intentos++ < 40) setTimeout(poner, 50); return; }
+      campo.focus();
+      campo.value = texto;
+      campo.dispatchEvent(new Event("input", { bubbles: true }));
+    })();
+  }
+})();
+</script>

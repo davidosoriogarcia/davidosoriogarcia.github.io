@@ -1,0 +1,18 @@
+---
+# Lo escribe herramientas/pasar_paginas.py desde 00_Docencia/04_Pagina/. No se edita a mano.
+pagetitle: "Software"
+body-classes: tipo-lista
+---
+
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<h1 class="title">Software</h1>
+</header>
+<ul class="elementos">
+<li>
+<h2><a href="/software/atlasti/">ATLAS.ti</a></h2>
+<p>Análisis de datos cualitativos.</p>
+</li>
+</ul>
+
+```

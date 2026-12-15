@@ -1,0 +1,18 @@
+---
+# Lo escribe herramientas/pasar_paginas.py desde 00_Docencia/04_Pagina/. No se edita a mano.
+pagetitle: "Datos y encuestas"
+body-classes: tipo-lista
+---
+
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<h1 class="title">Datos y encuestas</h1>
+</header>
+<ul class="elementos">
+<li>
+<h2><a href="/datos/imias/">IMIAS Manizales</a></h2>
+<p>Personas mayores de Manizales, con mediciones de 2012 a 2022.</p>
+</li>
+</ul>
+
+```

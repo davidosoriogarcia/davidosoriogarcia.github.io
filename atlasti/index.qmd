@@ -1,7 +1,18 @@
 ---
-title: "Taller de ATLAS.ti"
+pagetitle: "Taller de ATLAS.ti e IA"
+body-classes: tipo-indice
 ---
 
-## Edición vigente
-
-- [2026-2. Universidad Tecnológica de Pereira, Maestría en Educación](utp-2026/index.qmd)
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<p class="miga"><a href="/cursos/">Cursos y talleres</a></p>
+<h1 class="title">Taller de ATLAS.ti e IA</h1>
+</header>
+<h2>Edición más reciente</h2>
+<div class="caja">
+<h3>2026-2 · Universidad Tecnológica de Pereira</h3>
+<p>Maestría en Educación</p>
+<p class="con-boton"><a class="boton" href="/atlasti/utp-2026/">Ver fechas, plan y material</a></p>
+</div>
+<p>Software del taller: <a href="/software/atlasti/">ATLAS.ti</a></p>
+```

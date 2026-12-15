@@ -1,16 +1,42 @@
 /*-- scss:defaults --*/
+// Valores del manual de identidad visual (00_Metodos/04_Transversal/Identidad_visual/Manual_identidad_visual.md, §4 y §5).
+$petroleo: #134B5F;
+$petroleo-50: #89A5AF;
+$petroleo-25: #C4D2D7;
+$petroleo-10: #E7EDEF;
+$arena: #D9B77E;
+$arena-75: #E2C99E;
+$arena-50: #ECDBBE;
+$arena-25: #F6EDDF;
+$marron: #694B1E;
+$texto: #222B30;
+$secundario: #5B656A;
+$borde: #78838A;
+$error: #C0362C;
+$correcto: #1E7A4A;
+
 // Letra alojada en el sitio: nada se pide a Google Fonts (sin el @import del tema cosmo).
 $web-font-path: false;
 $font-family-sans-serif: "Atkinson Hyperlegible Next", system-ui, sans-serif;
-$body-bg: #ffffff;
-$body-color: #1a1a1a;
-$headings-color: #111111;
-$link-color: #1B5E63;
-$link-hover-color: #14494D;
-$text-muted: #3d3d3d;
-$navbar-bg: #ffffff;
-$navbar-fg: #1a1a1a;
-$navbar-hl: #1B5E63;
+$primary: $petroleo;
+$secondary: $borde;
+$body-bg: #FFFFFF;
+$body-color: $texto;
+$body-secondary-color: $secundario;
+$headings-color: $petroleo;
+$link-color: $petroleo;
+$link-hover-color: $petroleo;
+$link-decoration: underline;
+$link-hover-decoration: underline;
+$text-muted: $secundario;
+$border-color: $petroleo-25;
+$border-radius: 0;
+$input-border-color: $borde;
+$navbar-bg: #FFFFFF;
+$navbar-fg: $texto;
+$navbar-hl: $petroleo;
+$footer-bg: #FFFFFF;
+$footer-fg: $secundario;
 $line-height-base: 1.5;
 // Títulos con razón 1,2 sobre el cuerpo, sin tamaños que dependan del ancho de la ventana.
 $enable-rfs: false;
@@ -29,30 +55,246 @@ $font-weight-bolder: 600;
 @font-face { font-family: "Atkinson Hyperlegible Next"; font-style: normal; font-weight: 400; font-display: swap; src: url("fuentes/atkinson-hyperlegible-next-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Atkinson Hyperlegible Next"; font-style: italic; font-weight: 400; font-display: swap; src: url("fuentes/atkinson-hyperlegible-next-latin-400-italic.woff2") format("woff2"); }
 @font-face { font-family: "Atkinson Hyperlegible Next"; font-style: normal; font-weight: 600; font-display: swap; src: url("fuentes/atkinson-hyperlegible-next-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible Next"; font-style: italic; font-weight: 600; font-display: swap; src: url("fuentes/atkinson-hyperlegible-next-latin-600-italic.woff2") format("woff2"); }
 
-// Lectura: cuerpo de 19 px en computador y 17 px en teléfono, líneas de unos 70 caracteres, contraste de 7:1 o más.
-html, :root { font-size: 17px; }
-@media (min-width: 768px) { html, :root { font-size: 19px; } }
-body { line-height: 1.5; }
-h1, h2, h3, h4, .h1, .h2, .h3, .h4 { font-weight: 600; line-height: 1.2; }
-h4, .h4 { font-size: 1rem; }
-main.content { max-width: 31em; margin-inline: auto; }   // 31em deja unos 66 caracteres por línea de promedio y 73 de máximo (párrafo del plan, Atkinson)
-a { text-decoration: underline; text-underline-offset: 2px; }
-.navbar { border-bottom: 1px solid #6b6b6b; }
-.navbar .nav-link, .navbar .navbar-title { color: #1a1a1a !important; }
-.navbar .nav-link.active { color: #1B5E63 !important; }
-.navbar .nav-link.active:hover, .navbar .nav-link.active:focus { color: #14494D !important; }
-.quarto-title .subtitle, .text-muted { color: #3d3d3d !important; }
+/* ---------------------------------------------------------------- letra y texto */
 
-.firma { text-align: right; margin: 1.2rem 0 1.4rem; }
-.firma p { margin: 0 0 .15rem; }
-.firma .nombre { font-weight: 600; font-size: 1.1rem; }
-.datos-curso { background: #f4f4f2; border: 1px solid #6b6b6b; border-radius: 8px; padding: 1rem 1.25rem .4rem; margin: 0 0 2rem; color: #1a1a1a; }
-.datos-curso p, .datos-curso ul { margin-bottom: .6rem; }
+// Cuerpo de 19 px en computador y 17 en teléfono; texto secundario de 16 y 14.
+html, :root { font-size: 17px; --sec: 14px; }
+// Los mismos valores para los estilos propios de una página (ejercicio y síntesis).
+:root { --petroleo: #{$petroleo}; --petroleo-25: #{$petroleo-25}; --petroleo-10: #{$petroleo-10}; --arena: #{$arena}; --arena-75: #{$arena-75}; --arena-50: #{$arena-50}; --arena-25: #{$arena-25}; --marron: #{$marron}; --texto: #{$texto}; --secundario: #{$secundario}; --borde: #{$borde}; --error: #{$error}; --correcto: #{$correcto}; }
+@media (min-width: 768px) { html, :root { font-size: 19px; --sec: 16px; } }
+body { line-height: 1.5; text-align: left; hyphens: manual; -webkit-hyphens: manual; padding-top: 0 !important; }
+p { margin: 0 0 .8em; }
+b, strong { font-weight: 600; }
+.sin-corte { white-space: nowrap; }
+.sec { font-size: var(--sec); line-height: 1.4; color: $secundario; }
 
-// Página de una edición: el nombre del curso va centrado (regla 6 de 00_Docencia/CLAUDE.md).
-.plan-curso .quarto-title .title { text-align: center; }
+h1, h2, h3, h4, .h1, .h2, .h3, .h4 { font-weight: 600; line-height: 1.2; opacity: 1; }
+h1, .h1, h1.title, .quarto-title .title { font-size: 1.73rem; color: $petroleo; margin: 0 0 16px; }
+h2, .h2 { font-size: 1.44rem; color: $petroleo; margin: 34px 0 8px; padding: 0 0 4px; border-bottom: 1px solid $petroleo-25; }
+h3, .h3 { font-size: 1.2rem; color: $texto; margin: 26px 0 4px; padding: 0; border: 0; }
+h4, .h4 { font-size: 1rem; color: $texto; margin: 26px 0 4px; }
+#title-block-header { margin: 0; }
+#title-block-header .quarto-title-meta:empty { display: none; }
 
-// Botón de la edición que abre el material cifrado del grupo.
-.boton-grupo { display: inline-block; background: #1B5E63; color: #ffffff !important; font-weight: 600; text-decoration: none; padding: .5rem 1.25rem; border-radius: 8px; }
-.boton-grupo:hover, .boton-grupo:focus { background: #14494D; }
+// Enlaces: petróleo y subrayado; bajo el cursor el color no cambia y el subrayado pasa de 1 a 2 px.
+a { color: $petroleo; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: $petroleo; text-decoration-thickness: 2px; }
+h1 a, h2 a, h3 a, h4 a { font-weight: inherit; }
+// Foco del teclado: contorno de 2 px separado 2 px; petróleo 50 % sobre fondo oscuro.
+:focus-visible { outline: 2px solid $petroleo !important; outline-offset: 2px !important; }
+// Sin el halo de Bootstrap; el elemento seleccionado conserva su barra de 3 px cuando recibe el foco.
+.navbar .nav-link:focus-visible:not(.active):not(.show), .navbar .dropdown-item:focus-visible:not(.active), .navbar-toggler:focus:not([aria-expanded="true"]), .form-control:focus { box-shadow: none !important; }
+.sobre-oscuro :focus-visible { outline-color: $petroleo-50 !important; }
+main:focus, main:focus-visible { outline: 0 !important; }
+
+.saltar { position: absolute; left: -999em; z-index: 2000; }
+.saltar:focus { left: 16px; top: 8px; background: #FFFFFF; padding: 8px; }
+
+/* ---------------------------------------------------------------- encabezado y menú */
+
+#quarto-header { position: relative !important; z-index: 1030; transform: none !important; }
+.navbar { --bs-navbar-padding-y: 0; --bs-navbar-padding-x: 0; padding: 0 !important; background: #FFFFFF; border-bottom: 1px solid $petroleo-25; }
+// El logotipo mide 200 px en el teléfono y 240 en el computador. Su espacio libre es la altura de la D de “David”,
+// 670 de las 9.331 unidades del ancho (Medidas.json): 14,4 y 17,3 px por los cuatro lados.
+.navbar .navbar-container { display: flex; flex-wrap: wrap; align-items: center; max-width: none; padding: 16px; gap: 0 16px; }
+.navbar .navbar-container > .navbar-brand-container { order: 1; flex: none; max-width: none; margin: 0 auto 0 0 !important; min-width: 0; display: block; }
+.navbar .navbar-brand { display: block; margin: 0; padding: 0; line-height: 0; }
+.navbar .navbar-brand img.light-content { width: 200px; height: auto; max-height: none; padding: 0; display: block; }
+.navbar .navbar-brand img.dark-content { display: none; }
+.navbar .nav-link, .navbar .dropdown-item { color: $texto; text-decoration: none; text-underline-offset: 3px; font-size: 1rem; }
+.navbar .nav-link:hover, .navbar .dropdown-item:hover { color: $texto; background: none; text-decoration: underline; text-decoration-thickness: 2px; }
+.navbar .nav-link.active, .navbar .dropdown-item.active { color: $texto; background: $petroleo-25; }
+.navbar .quarto-navbar-tools, .navbar .quarto-color-scheme-toggle { display: none !important; }
+.navbar .navbar-toggler { order: 3; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin: 0 !important; padding: 9px 14px; border: 1px solid $borde; border-radius: 0; color: $texto !important; font-size: 1rem; line-height: 1.5; }
+.navbar-toggler-icon { width: 16px; height: 2px; background: $texto !important; box-shadow: 0 5px 0 $texto, 0 -5px 0 $texto; }
+.navbar-toggler::after { content: "Menú"; }
+.navbar-toggler[aria-expanded="true"] { background: $petroleo-25; box-shadow: inset 0 -3px 0 $petroleo; }
+#navbarCollapse { order: 4; }
+#quarto-search { order: 3; }
+
+// Teléfono: “Menú” abre las listas ya desplegadas, con el campo del buscador encima.
+@media (max-width: 991.98px) {
+  #quarto-search { display: none !important; }
+  #navbarCollapse { flex-basis: 100%; }
+  .navbar .navbar-nav { max-height: none; overflow: visible; margin: 0 !important; padding: 0 0 8px; }
+  .navbar .navbar-nav .nav-item { width: 100%; }
+  .navbar .dropdown-toggle { pointer-events: none; padding: 0 !important; margin: 16px 0 2px; font-weight: 600; color: $petroleo !important; background: none !important; }
+  .navbar .dropdown-toggle::after { display: none; }
+  .navbar .dropdown-menu { display: block; position: static !important; transform: none !important; border: 0; box-shadow: none; margin: 0; padding: 0; background: none; }
+  .navbar .dropdown-item { min-height: 44px; padding: 10px 12px; white-space: normal; }
+  .navbar .dropdown-item.active { box-shadow: inset 3px 0 0 $petroleo; }
+  .navbar .nav-item:not(.dropdown) > .nav-link { min-height: 44px; margin-top: 10px; padding: 10px 0; font-weight: 600; color: $petroleo; }
+  .navbar .nav-item:not(.dropdown) > .nav-link.active { padding-inline: 12px; color: $texto; box-shadow: inset 3px 0 0 $petroleo; }
+  .busca { margin: 16px 0 4px; }
+  .busca label { display: block; margin: 0 0 4px; font-size: var(--sec); line-height: 1.4; color: $texto; }
+  .busca div { display: flex; gap: 8px; }
+  .busca input { flex: 1; min-width: 0; min-height: 44px; padding: 9px 10px; border: 1px solid $borde; border-radius: 0; background: #FFFFFF; color: $texto; font: inherit; }
+}
+@media (max-width: 359.98px) { .navbar .navbar-container { gap: 0 8px; } .navbar-toggler-icon { display: none; } .navbar-toggler { padding-inline: 8px; } }
+@media (min-width: 768px) { .navbar .navbar-container { padding: 20px 32px; } .navbar .navbar-brand img.light-content { width: 240px; } }
+@media (min-width: 992px) {
+  .busca { display: none; }
+  .navbar .navbar-toggler { display: none; }
+  #navbarCollapse { order: 2; flex: none; margin-left: auto; }
+  .navbar .navbar-nav { gap: 6px; margin: 0 !important; overflow: visible; }
+  .navbar .nav-link { padding: 8px 12px !important; }
+  .navbar .nav-link.active, .navbar .nav-link.show { background: $petroleo-25; box-shadow: inset 0 -3px 0 $petroleo; color: $texto; }
+  .navbar .dropdown-toggle::after { display: inline-block; width: 7px; height: 7px; margin-left: 8px; border: 0; border-right: 2px solid $texto; border-bottom: 2px solid $texto; transform: translateY(-3px) rotate(45deg); vertical-align: baseline; }
+  .navbar .dropdown-menu { left: 0 !important; right: auto !important; min-width: 15em; margin-top: 6px !important; padding: 6px; border: 1px solid $borde; border-radius: 0; background: #FFFFFF; box-shadow: none; font-size: 1rem; }
+  .navbar .dropdown-item { padding: 8px 12px; }
+  .navbar .dropdown-item.active { box-shadow: inset 3px 0 0 $petroleo; }
+}
+
+// Entre 992 y 1.080 px el encabezado cabe en una línea con menos aire entre las entradas.
+@media (min-width: 992px) and (max-width: 1079.98px) {
+  .navbar .navbar-container { padding-inline: 20px; flex-wrap: nowrap; }
+  .navbar .navbar-nav { gap: 2px; }
+  .navbar .nav-link { padding-inline: 8px !important; }
+}
+
+/* ---------------------------------------------------------------- buscador */
+
+.navbar #quarto-search { margin: 0; }
+.navbar #quarto-search.type-overlay .aa-Autocomplete, .navbar #quarto-search .aa-Autocomplete { width: auto; }
+#quarto-search .aa-DetachedSearchButton { display: inline-flex; align-items: center; width: auto; height: auto; min-height: 44px; margin: 0; padding: 8px 14px; border: 1px solid $borde; border-radius: 0; background: #FFFFFF; color: $texto; font: inherit; cursor: pointer; }
+#quarto-search .aa-DetachedSearchButton:hover { background: #FFFFFF; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+#quarto-search .aa-DetachedSearchButton::after { content: "Buscar"; }
+#quarto-search .aa-DetachedSearchButtonIcon { position: static; flex: none; width: auto; height: auto; margin: 0 8px 0 0; padding: 0; color: $texto; display: inline-flex; }
+#quarto-search .aa-DetachedSearchButtonIcon svg, #quarto-search .aa-SubmitIcon { width: 18px; height: 18px; color: $texto; }
+#quarto-search .aa-DetachedSearchButtonPlaceholder, #quarto-search .aa-DetachedSearchButtonQuery { display: none; }
+.aa-DetachedOverlay { background: rgba(34, 43, 48, .5) !important; }
+.aa-DetachedContainer { --aa-text-color-rgb: 34, 43, 48; --aa-primary-color-rgb: 19, 75, 95; border-radius: 0 !important; background: #FFFFFF; box-shadow: none !important; border: 1px solid $borde !important; }
+.aa-DetachedContainer .aa-Form { border: 1px solid $borde !important; border-radius: 0 !important; box-shadow: none !important; background: #FFFFFF !important; }
+.aa-DetachedContainer .aa-Input { color: $texto !important; font: inherit !important; }
+.aa-DetachedContainer .aa-Input::placeholder { color: $secundario !important; opacity: 1; }
+.aa-DetachedContainer .aa-SubmitIcon, .aa-DetachedContainer .aa-ClearIcon { color: $texto !important; }
+.aa-DetachedContainer .aa-DetachedCancelButton { color: $petroleo !important; font: inherit; }
+.aa-DetachedContainer .aa-Panel, .aa-DetachedContainer .aa-PanelLayout { background: #FFFFFF; color: $texto; }
+.aa-DetachedContainer .aa-SourceHeader .search-result-header-no-results, .aa-DetachedContainer .search-result-header, .aa-DetachedContainer .aa-SourceHeader { background: #FFFFFF !important; color: $secundario !important; font-size: var(--sec) !important; opacity: 1 !important; }
+.aa-DetachedContainer .search-item, .aa-DetachedContainer .search-result-more { color: $texto !important; background: #FFFFFF; border-color: $petroleo-25 !important; border-radius: 0 !important; box-shadow: none !important; }
+.aa-DetachedContainer .search-item * { color: $texto !important; opacity: 1 !important; }
+.aa-DetachedContainer .search-result-title, .aa-DetachedContainer .search-result-title * { font-weight: 600; font-size: 1rem !important; }
+.aa-DetachedContainer .search-result-text, .aa-DetachedContainer .search-result-section, .aa-DetachedContainer .search-result-crumbs, .aa-DetachedContainer .search-result-more { font-size: var(--sec) !important; line-height: 1.4 !important; }
+.aa-DetachedContainer .search-result-link { text-decoration: none; }
+// Resultado elegido con el teclado o el cursor: el estado seleccionado del manual.
+.aa-DetachedContainer li.aa-Item { padding: 0; background: #FFFFFF !important; }
+.aa-DetachedContainer li.aa-Item[aria-selected="true"] .search-item { background-color: $petroleo-25 !important; box-shadow: inset 3px 0 0 $petroleo !important; }
+.aa-DetachedContainer li.aa-Item .search-item * { background-color: transparent !important; }
+.aa-DetachedContainer li.aa-Item .search-item mark.search-match, .aa-DetachedContainer li.aa-Item .search-item .search-match.mark, main mark.search-match { background: $petroleo-25 !important; color: $texto !important; font-weight: 600; padding: 0; }
+.aa-DetachedContainer li.aa-Item[aria-selected="true"] .search-item mark.search-match { background-color: #FFFFFF !important; }
+
+/* ---------------------------------------------------------------- columna y pie */
+
+#quarto-content { display: block !important; width: 100%; max-width: none; margin: 0; padding: 0 !important; }
+main.content { max-width: 31em; margin: 0 auto !important; padding: 28px 16px 56px !important; min-height: 50vh; }
+// Quarto acorta el espacio del primer título de sección; aquí todos llevan el del manual.
+#quarto-content main.content section.level2 > h2 { margin-top: 34px; }
+#quarto-content main.content section.level3 > h3 { margin-top: 26px; }
+@media (min-width: 768px) { main.content { padding: 40px 0 72px !important; } }
+main.content a, .nav-footer a { padding-block: 2px; }
+main.content li { margin-bottom: .3em; }
+main.content p, main.content li, main.content dd, h1, h2, h3, h4 { overflow-wrap: break-word; }
+main.content hr { margin: 24px 0; border: 0; border-top: 1px solid $petroleo-25; opacity: 1; }
+#quarto-back-to-top, .nav-page { display: none !important; }
+
+.nav-footer { display: block !important; padding: 22px 16px 30px !important; border-top: 1px solid $petroleo-25 !important; background: #FFFFFF; color: $secundario; font-size: var(--sec); line-height: 1.4; text-align: left; }
+.nav-footer > div { display: block !important; font-size: var(--sec) !important; min-height: 0 !important; width: auto !important; max-width: calc(31 * 17px); margin: 0 auto !important; padding: 0 !important; text-align: left !important; }
+@media (min-width: 768px) { .nav-footer > div { max-width: calc(31 * 19px); } }
+.nav-footer > .nav-footer-left, .nav-footer > .nav-footer-right { display: none !important; }
+.nav-footer p { margin: 0 0 6px; }
+.nav-footer a { color: $secundario !important; }
+.nav-footer p:first-child a { display: inline-block; margin-right: 16px; padding: 5px 0; }
+
+/* ---------------------------------------------------------------- piezas comunes */
+
+.miga, .regreso { margin: 0 0 14px; font-size: var(--sec); line-height: 1.4; color: $secundario; }
+.miga a, .regreso a { display: inline-block; padding: 4px 0 !important; color: $secundario; text-decoration: underline !important; }
+.miga a:hover, .regreso a:hover { color: $secundario; }
+
+.caja, .datos-curso { margin: 0 0 1em; padding: 18px 20px; background: $petroleo-10; color: $texto; }
+.acceso { margin: 0 0 14px; padding: 18px 20px; background: $arena-25; border: 1px solid $borde; color: $texto; }
+.caja > :first-child, .acceso > :first-child, .datos-curso > :first-child { margin-top: 0; }
+.caja > :last-child, .acceso > :last-child, .datos-curso > :last-child { margin-bottom: 0; }
+.caja h3, .acceso h2, .acceso h3 { margin: 0 0 4px; padding: 0; border: 0; font-size: 1.2rem; color: $texto; }
+.con-boton { margin: 12px 0 0; }
+
+// Botón: fondo petróleo que no cambia bajo el cursor; el rótulo se subraya.
+.boton, .boton-grupo { display: inline-block; min-height: 44px; padding: 8px 18px !important; border: 0; border-radius: 0; background: $petroleo; color: #FFFFFF !important; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.boton:hover, .boton-grupo:hover { background: $petroleo; color: #FFFFFF; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+dl.datos { display: grid; grid-template-columns: 1fr; gap: 2px 16px; margin: 0; }
+dl.datos dt { margin-top: 8px; font-size: var(--sec); line-height: 1.4; font-weight: 600; color: $texto; }
+dl.datos dt:first-child { margin-top: 0; }
+dl.datos dd { margin: 0; }
+@media (min-width: 768px) { dl.datos { grid-template-columns: 8em 1fr; gap: 8px 16px; } dl.datos dt { margin-top: 0; padding-top: 3px; } }
+
+main.content table { width: 100%; margin: 0 0 1em; border-collapse: collapse; font-size: 1rem; color: $texto; font-feature-settings: "tnum"; }
+main.content table, main.content table thead, main.content table tbody { border: 0 !important; }
+main.content table th { padding: 6px 12px 6px 0; border: 0; border-bottom: 2px solid $petroleo-25; background: none; font-size: var(--sec); line-height: 1.4; font-weight: 600; text-align: left; color: $texto; }
+main.content table td { padding: 8px 12px 8px 0; border: 0; border-bottom: 1px solid $petroleo-25; background: none; text-align: left; vertical-align: top; color: $texto; }
+
+/* ---------------------------------------------------------------- portada */
+
+// La red queda fuera del espacio libre del logotipo: la altura de su D, 670 de las 6.553 unidades del ancho.
+h1.con-red { display: flex; align-items: flex-end; gap: 25px; margin: 8px 0 28px; line-height: 0; }
+.con-red .principal { width: 240px; height: auto; flex: 0 1 auto; min-width: 0; }
+.con-red .red { height: 72px; width: auto; flex: none; }
+@media (max-width: 359.98px) { .con-red .red { display: none; } }
+@media (min-width: 768px) { h1.con-red { gap: 35px; margin-bottom: 36px; } .con-red .principal { width: 340px; } .con-red .red { height: 101px; } }
+.cargo { margin: 0 0 16px; }
+.arena { padding: 22px 20px; background: $arena; color: $petroleo; }
+.arena p { margin: 0; font-size: 1.2rem; line-height: 1.5; }
+.puertas { display: grid; gap: 16px; margin-top: 22px; }
+@media (min-width: 768px) { .puertas { grid-template-columns: 1fr 1fr; gap: 20px; } }
+.puerta { padding: 18px 20px; border: 1px solid $borde; }
+.puerta h2 { margin: 0 0 6px; padding: 0; border: 0; }
+.puerta ul, ul.enlaces { margin: 0; padding: 0; list-style: none; }
+main.content .puerta li, main.content ul.enlaces li { margin: 0; }
+.puerta li a, ul.enlaces li a { display: inline-block; padding: 8px 0 !important; }
+
+/* ---------------------------------------------------------------- listas */
+
+ul.elementos, ul.refs, ul.proy { margin: 0; padding: 0; list-style: none; }
+ul.elementos > li { margin: 0; padding: 16px 0; border-bottom: 1px solid $petroleo-25; }
+ul.elementos > li:first-child { border-top: 1px solid $petroleo-25; }
+ul.elementos h2 { margin: 0 0 4px; padding: 0; border: 0; font-size: 1.2rem; }
+ul.elementos p { margin: 0; }
+ul.elementos p.sec { margin-top: 4px; }
+
+// Grupos desplegables: banda de petróleo 10 % con barra a la izquierda y el número de elementos.
+details.grupo { margin: 18px 0 0; }
+details.grupo > summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 44px; padding: 12px 18px; list-style: none; cursor: pointer; background: $petroleo-10; border-left: 6px solid $petroleo; color: $petroleo; }
+details.grupo > summary::-webkit-details-marker { display: none; }
+details.grupo > summary h2, details.grupo > summary h3 { margin: 0; padding: 0; border: 0; font-size: 1.2rem; color: $petroleo; }
+details.grupo > summary:hover h2, details.grupo > summary:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+details.grupo > summary .n { flex: none; font-size: var(--sec); line-height: 1.4; color: $secundario; white-space: nowrap; }
+details.grupo > summary .n::after { content: ""; display: inline-block; width: 7px; height: 7px; margin-left: 10px; border-right: 2px solid $petroleo; border-bottom: 2px solid $petroleo; transform: translateY(-3px) rotate(45deg); }
+details.grupo[open] > summary .n::after { transform: translateY(1px) rotate(225deg); }
+ul.proy { margin-left: 24px; }
+ul.proy > li { margin: 0; padding: 12px 0; border-bottom: 1px solid $petroleo-25; }
+ul.proy h3, ul.proy .nombre { margin: 0 0 4px; font-size: 1rem; font-weight: 600; line-height: 1.2; color: $texto; }
+ul.proy .nombre a { font-weight: inherit; }
+ul.proy p { margin: 0; }
+
+// Publicaciones y ponencias.
+.filtrar { margin: 0 0 8px; }
+.filtrar[hidden] { display: none; }
+.filtro-rot { margin: 12px 0 4px; font-size: var(--sec); line-height: 1.4; font-weight: 600; color: $texto; }
+.filtros-obras { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+.filtros-obras button { min-height: 44px; padding: 8px 12px; border: 1px solid $borde; border-radius: 0; background: #FFFFFF; color: $texto; font: inherit; text-align: left; cursor: pointer; }
+.filtros-obras button:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.filtros-obras button[aria-pressed="true"] { background: $petroleo-25; box-shadow: inset 0 -3px 0 $petroleo; }
+.filtros-obras button:disabled { color: $secundario; border-style: dashed; cursor: default; text-decoration: none; }
+ul.refs > li { margin: 0; padding: 12px 0; border-bottom: 1px solid $petroleo-25; overflow-wrap: break-word; }
+ul.refs .tipo { display: block; font-size: var(--sec); line-height: 1.4; color: $secundario; }
+[hidden] { display: none !important; }
+
+/* ---------------------------------------------------------------- edición de un curso */
+
+// El nombre del curso va centrado y la firma a la derecha (regla 6 de 00_Docencia/CLAUDE.md).
+.plan-curso h1.title { text-align: center; }
+.firma { margin: 0 0 22px; text-align: right; }
+.firma p { margin: 0 0 2px; }
+.firma .nombre { font-weight: 600; }

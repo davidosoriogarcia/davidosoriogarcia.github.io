@@ -1,0 +1,166 @@
+---
+# Lo escribe herramientas/pasar_paginas.py desde 00_Docencia/04_Pagina/. No se edita a mano.
+pagetitle: "Áreas y proyectos"
+body-classes: tipo-lista
+---
+
+```{=html}
+<header id="title-block-header" class="quarto-title-block default">
+<h1 class="title">Áreas y proyectos</h1>
+</header>
+<details class="grupo" open>
+<summary><h2>Envejecimiento y vejez</h2> <span class="n">3 proyectos</span></summary>
+<ul class="proy">
+<li>
+<h3>Contribución de las redes de soporte social al bienestar de las personas mayores de Manizales</h3>
+<p class="sec">En curso · 2024- · Doctorando · Pontificia Universidad Javeriana</p>
+</li>
+<li>
+<h3>Trayectorias de movilidad en ancianos frágiles de Manizales</h3>
+<p class="sec">2020-2023 · Coinvestigador · Universidad de Caldas</p>
+</li>
+<li>
+<h3>Elaboración de la Política de envejecimiento y vejez en Caldas</h3>
+<p class="sec">2017-2018 · Investigador principal · Universidad de Caldas y Gobernación de Caldas</p>
+</li>
+</ul>
+</details>
+<details class="grupo">
+<summary><h2>Educación superior</h2> <span class="n">4 proyectos</span></summary>
+<ul class="proy">
+<li>
+<h3>Caracterización del uso de sustancias psicoactivas y salud mental en estudiantes, docentes y administrativos de la Universidad de Caldas: línea base 2023</h3>
+<p class="sec">2023 · Investigador principal</p>
+</li>
+<li>
+<h3>Impacto de la gestión académica en la calidad de los programas de pregrado</h3>
+<p class="sec">2021-2023 · Coinvestigador · Universidad de Caldas</p>
+</li>
+<li>
+<h3>Deserción por cohortes de los programas de pregrado de la Universidad de Caldas</h3>
+<p class="sec">2015-2016 · Coinvestigador</p>
+</li>
+<li>
+<h3>Caracterización de las prácticas de uso de sustancias psicoactivas en estudiantes universitarios, etapas I y III</h3>
+<p class="sec">2015-2016 · Coinvestigador</p>
+</li>
+</ul>
+</details>
+<details class="grupo">
+<summary><h2>Enseñanza y métodos de investigación</h2> <span class="n">2 proyectos</span></summary>
+<ul class="proy">
+<li>
+<h3>Semillero de investigación Desigualdades Sociales</h3>
+<p class="sec">2020-2023 · Coordinador · Universidad de Caldas</p>
+</li>
+<li>
+<h3>Student 4 Change. Social entrepreneurship in academia</h3>
+<p class="sec">2017-2019 · Investigador principal · Erasmus+</p>
+</li>
+</ul>
+</details>
+<details class="grupo">
+<summary><h2>Conflicto, paz y acción política</h2> <span class="n">4 proyectos</span></summary>
+<ul class="proy">
+<li>
+<h3>Hilando capacidades políticas para las transiciones en los territorios</h3>
+<p class="sec">2017-2023 · Coinvestigador · Colombia Científica</p>
+</li>
+<li>
+<h3>Capacidades socioculturales para la construcción de paz en tres subregiones del departamento de Caldas</h3>
+<p class="sec">2016-2018 · Coinvestigador</p>
+</li>
+<li>
+<h3>Prácticas políticas: un acercamiento etnográfico y comparativo a las dinámicas electorales del 2014 en la ciudad de Manizales</h3>
+<p class="sec">2014-2015 · Joven investigador · Colciencias</p>
+</li>
+<li>
+<h3>Políticas del desinterés: el juego de las disposiciones y los incentivos en la movilización al Concejo de Manizales 2011</h3>
+<p class="sec">2012-2014 · Estudiante investigador</p>
+</li>
+</ul>
+</details>
+<details class="grupo">
+<summary><h2>Otros proyectos</h2> <span class="n">1 proyecto</span></summary>
+<ul class="proy">
+<li>
+<h3>Desarrollo tecnológico basado en la metodología propuesta para auditorías de seguridad vial</h3>
+<p class="sec">2018-2021 · Coinvestigador</p>
+</li>
+</ul>
+</details>
+<details class="grupo">
+<summary><h2>Extensión y consultorías</h2> <span class="n">17 proyectos</span></summary>
+<ul class="proy">
+<li>
+<h3>Creación del plan de acción de la política pública de envejecimiento y vejez del departamento de Caldas</h3>
+<p class="sec">2018 · Coordinador</p>
+</li>
+<li>
+<h3>Coursera for Campus Universidad de Caldas</h3>
+<p class="sec">2020 · Coordinador</p>
+</li>
+<li>
+<h3>Caracterización de egresados de la Universidad de Caldas</h3>
+<p class="sec">2019 · Coordinador</p>
+</li>
+<li>
+<h3>Apoyo en la implementación de un repositorio de datos secundarios de la Facultad de Ciencias Jurídicas y Sociales</h3>
+<p class="sec">2015 · Consultor</p>
+</li>
+<li>
+<h3>Taller Nacional de Creación: escritura académica con equipo de campo del Chocó y becarios de doctorado de la UTCH</h3>
+<p class="sec">2022 · Coordinador</p>
+</li>
+<li>
+<h3>Diplomado en análisis de información en ciencias sociales</h3>
+<p class="sec">2021-2022 · Coordinador</p>
+</li>
+<li>
+<h3>Coloquios Antropológicos</h3>
+<p class="sec">2016 · Docente participante</p>
+</li>
+<li>
+<h3>Antropología y construcción de paz en Colombia</h3>
+<p class="sec">2022 · Coordinador</p>
+</li>
+<li>
+<h3>Diplomado en conflictividades, capacidades políticas y construcción de paces en los territorios</h3>
+<p class="sec">2020-2021 · Docente</p>
+</li>
+<li>
+<h3>Formulación, estandarización y evaluación de políticas públicas en Caldas</h3>
+<p class="sec">2023 · Coordinador</p>
+</li>
+<li>
+<h3>Centro de Investigación y Divulgación del Pasado Arqueológico de Caldas (CIDPAC)</h3>
+<p class="sec">2022 · Docente participante</p>
+</li>
+<li>
+<h3>Caracterización sociodemográfica y levantamiento de necesidades en los centros poblados El Reposo y La Floresta (Chinchiná)</h3>
+<p class="sec">2018-2019 · Participante</p>
+</li>
+<li>
+<h3>Diseño y transferencia metodológica para la realización de mapeos y caracterización de sectores creativos</h3>
+<p class="sec">2017 · Coordinador</p>
+</li>
+<li>
+<h3>Elaboración del censo de recicladores de residuos sólidos de Manizales</h3>
+<p class="sec">2016 · Consultor</p>
+</li>
+<li>
+<h3>Formulación del proyecto de financiación de la primera etapa del Centro Cultural Universitario Rogelio Salmona</h3>
+<p class="sec">2016 · Consultor</p>
+</li>
+<li>
+<h3>Apoyo técnico para tratamiento de información sobre gentrificación y obsolescencia</h3>
+<p class="sec">2016 · Consultor</p>
+</li>
+<li>
+<h3>Elaboración del Plan de Etnodesarrollo de la comunidad afrodescendiente del municipio de La Dorada, Caldas</h3>
+<p class="sec">2015 · Consultor</p>
+</li>
+</ul>
+</details>
+
+```
